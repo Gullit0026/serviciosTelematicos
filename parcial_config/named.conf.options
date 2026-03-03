@@ -1,0 +1,16 @@
+options { directory "/var/cache/bind";
+
+	recursion no;
+
+	allow-transfer { 192.168.50.2; };
+
+	allow-query { any; };
+
+	notify yes;
+
+	dnssec-validation auto;
+
+	listen-on { any; };
+
+	listen-on-v6 { any; };
+};
